@@ -1,0 +1,87 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    margin: 0;
+    height: 100vh;
+    background: #0f0b14;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.app {
+    width: 380px;
+}
+
+.input-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+input {
+    flex: 1;
+    padding: 16px 18px;
+    background: #15101c;
+    border: none;
+    border-radius: 14px;
+    color: #ccc;
+    font-size: 16px;
+    outline: none;
+    box-shadow: 
+        inset 5px 5px 10px #0b0710,
+        inset -5px -5px 10px #1f1728;
+}
+
+input::placeholder {
+    color: #555;
+}
+
+button {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    border: none;
+    background: #f5c400;
+    color: #000;
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 
+        4px 4px 10px #0b0710,
+        -4px -4px 10px #1f1728;
+}
+
+
+ul{
+    list-style: none;
+    padding: 0;
+    margin-top: 25px;
+}
+
+li {
+    background: #1a1125;
+    padding: 16px 18px;
+    border-radius: 14px;
+    color: #aaa;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    box-shadow: 
+        5px 5px 12px #0b0710,
+        -5px -5px 12px #241834;
+}
+
+
+li.completed {
+    text-decoration: line-through;
+    opacity: 0.5;
+}
+
+li  input[type = "checkbox"] {
+    accent-color: #7f5af0;
+}
